@@ -744,11 +744,11 @@
 }
 
 .section-pad {
-  padding-block: 64px;
+  padding-block: 48px;
 }
 
 .intro-section {
-  padding-block: 64px;
+  padding-block: 48px;
   background: linear-gradient(180deg, #fff 0%, #fbfcff 100%);
 }
 
@@ -959,7 +959,7 @@
 }
 
 .ai-section {
-  padding-block: 56px;
+  padding-block: 48px;
 }
 
 .ai-panel {
@@ -1225,7 +1225,7 @@
 
 .contact-section {
   padding-top: 0;
-  padding-bottom: 56px;
+  padding-bottom: 40px;
 }
 
 .contact-panel {
@@ -1495,7 +1495,7 @@
   }
 
   .section-pad {
-    padding-block: 56px;
+    padding-block: 44px;
   }
 
   .feature-grid {
@@ -1621,7 +1621,7 @@
   }
 
   .section-pad {
-    padding-block: 44px;
+    padding-block: 32px;
   }
 
   .intro-grid,
@@ -1727,7 +1727,7 @@
   }
 
   .contact-section {
-    padding-bottom: 40px;
+    padding-bottom: 28px;
   }
 
   .contact-panel {
@@ -2041,7 +2041,7 @@
 .hero-section {
   position: relative;
   overflow: hidden;
-  padding: clamp(44px, 5vw, 64px) 0 48px;
+  padding: clamp(44px, 5vw, 64px) 0 36px;
   background:
     radial-gradient(ellipse at 82% 30%, rgba(220, 230, 255, .72), transparent 40%),
     linear-gradient(180deg, #f8faff 0%, #fff 100%);
@@ -2130,7 +2130,7 @@
 
 @media (max-width: 900px) {
   .hero-section {
-    padding: 36px 0 40px;
+    padding: 36px 0 28px;
   }
 
   .hero-content {
