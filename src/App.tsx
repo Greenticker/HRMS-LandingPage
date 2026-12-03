@@ -195,36 +195,22 @@ function App() {
 
       <main>
         <section className="hero-section" id="home">
-          <div className="content-width hero-content" id="platform">
-            <div className="hero-copy">
-              <span className="eyebrow"><Sparkles size={14} aria-hidden="true" /> AI-first HRMS</span>
-              <h1>People-first HR.<br /><span>AI, built in.</span></h1>
-              <p className="hero-description">
-                Bring employee management, attendance, payroll, and everyday HR support
-                together in one connected platform.
-              </p>
-              <div className="hero-actions">
-                <button className="button button-primary button-large" type="button" onClick={openDemo}>
-                  Book a demo <ArrowUpRight size={17} aria-hidden="true" />
-                </button>
-                <a className="button button-outline button-large" href="#features">
-                  Explore the platform <ArrowRight size={16} aria-hidden="true" />
-                </a>
-              </div>
-              <ul className="hero-capabilities" aria-label="Platform highlights">
-                <li><Check size={14} aria-hidden="true" /> Employee management</li>
-                <li><Check size={14} aria-hidden="true" /> Payroll &amp; attendance</li>
-                <li><Check size={14} aria-hidden="true" /> AI-powered support</li>
-              </ul>
-            </div>
-            <figure className="hero-visual">
-              <img
-                className="hero-screenshot"
-                src="/images/vetanai-dashboard.png"
-                alt="VetanAI admin workspace dashboard with people, attendance, shifts, and quick-access tools"
-                fetchPriority="high"
-              />
-            </figure>
+          <div className="hero-art" id="platform">
+            <img
+              className="hero-art-image"
+              src="/images/vetanai-hero-reference.png"
+              alt="People-first HR with AI built in, alongside a preview of the VetanAI HR management dashboard"
+              width="1600"
+              height="665"
+              fetchPriority="high"
+            />
+            <button
+              className="hero-art-hotspot hero-art-demo"
+              type="button"
+              aria-label="Book a demo"
+              onClick={openDemo}
+            />
+            <a className="hero-art-hotspot hero-art-features" href="#features" aria-label="Explore the platform" />
           </div>
         </section>
 
@@ -338,16 +324,21 @@ function App() {
         </section>
 
         <section className="contact-section section-pad" id="contact">
-          <div className="content-width contact-panel">
-            <div>
-              <span className="section-kicker">Ready when you are</span>
-              <h2>Let’s make HR<br /><span>work better.</span></h2>
-              <p>See how VetanAI can bring your people operations together.</p>
-            </div>
-            <button className="button button-primary button-large" type="button" onClick={openDemo}>
-              Book a demo <ArrowRight size={17} />
-            </button>
-            <span className="contact-orb" aria-hidden="true" />
+          <div className="contact-art">
+            <img
+              className="contact-art-image"
+              src="/images/vetanai-contact-cta.png"
+              alt="VetanAI contact artwork with the headline Let’s make HR work better and an AI Copilot preview."
+              width="1600"
+              height="600"
+              loading="lazy"
+            />
+            <button
+              className="contact-art-hotspot contact-art-demo"
+              type="button"
+              aria-label="Book a demo"
+              onClick={openDemo}
+            />
           </div>
         </section>
       </main>
