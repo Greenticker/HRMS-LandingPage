@@ -19,7 +19,10 @@
   --text: #1e293b;
   --muted: #475569;
   --border: #e2e8f0;
-  --orange: #f07826;
+  --orange: #f26716;
+  --orange-strong: #e2560a;
+  --orange-text: #c2410c;
+  --orange-gradient: linear-gradient(135deg, #f26716 0%, #dc520a 100%);
   --success: #16a34a;
   --warning: #d97706;
   --ai: #6d28d9;

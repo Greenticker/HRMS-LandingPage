@@ -244,7 +244,7 @@ function App() {
             <a href="#features" onClick={closeMenu}>Features</a>
             <a href="#why-vetanai" onClick={closeMenu}>Why VetanAI</a>
             <a href="#contact" onClick={closeMenu}>Contact us</a>
-            <button className="button button-primary nav-cta" type="button" onClick={openDemo}>
+            <button className="button button-accent nav-cta" type="button" onClick={openDemo}>
               Book a demo <ArrowUpRight size={16} aria-hidden="true" />
             </button>
           </nav>
@@ -266,7 +266,7 @@ function App() {
                 together in one connected platform.
               </p>
               <div className="hero-cta">
-                <button className="hero-btn hero-btn-solid" type="button" onClick={openDemo}>
+                <button className="hero-btn hero-btn-accent" type="button" onClick={openDemo}>
                   Book a demo <ArrowUpRight size={18} aria-hidden="true" />
                 </button>
                 <a className="hero-btn hero-btn-ghost" href="#features">
@@ -459,7 +459,7 @@ function App() {
                 <span>work better.</span>
               </h2>
               <p className="contact-cta-lead">See how VetanAI can bring your people operations together.</p>
-              <button className="hero-btn hero-btn-solid" type="button" onClick={openDemo}>
+              <button className="hero-btn hero-btn-accent" type="button" onClick={openDemo}>
                 Book a demo <ArrowRight size={18} aria-hidden="true" />
               </button>
             </div>
@@ -516,7 +516,7 @@ function App() {
                   <input id="demo-email" name="email" type="email" autoComplete="email" placeholder="you@company.com" required />
                   <label htmlFor="demo-company">Company name</label>
                   <input id="demo-company" name="company" autoComplete="organization" placeholder="Your organization" />
-                  <button className="button button-primary submit-button" type="submit">Request a demo <ArrowRight size={16} /></button>
+                  <button className="button button-accent submit-button" type="submit">Request a demo <ArrowRight size={16} /></button>
                 </form>
               </>
             )}

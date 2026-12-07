@@ -93,6 +93,16 @@
   background: #1b3475;
 }
 
+.button-accent {
+  color: #fff;
+  background: var(--orange-gradient);
+  box-shadow: 0 8px 18px rgba(226, 86, 10, .25);
+}
+
+.button-accent:hover {
+  background: var(--orange-strong);
+}
+
 .button-outline {
   border-color: #cbd5e1;
   color: var(--navy);
@@ -149,7 +159,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: var(--brand);
+  color: var(--orange-text);
   font-size: 11px;
   font-weight: 600;
   letter-spacing: .09em;
@@ -2262,6 +2272,16 @@
   background: #eef3ff;
 }
 
+.hero-btn-accent {
+  color: #fff;
+  background: var(--orange-gradient);
+  box-shadow: 0 12px 26px rgba(226, 86, 10, .35);
+}
+
+.hero-btn-accent:hover {
+  background: var(--orange-strong);
+}
+
 .hero-btn-ghost {
   border-color: rgba(255, 255, 255, .75);
   color: #fff;
@@ -2291,7 +2311,11 @@
 }
 
 .hero-points svg {
-  color: #5eead4;
+  color: var(--orange);
+}
+
+.hero-badge svg {
+  color: #ffa15c;
 }
 
 .hero-media {
@@ -2768,7 +2792,7 @@
   height: 4px;
   margin-top: 26px;
   border-radius: 999px;
-  background: #8fd3ff;
+  background: var(--orange);
 }
 
 .advantages-intro p {
