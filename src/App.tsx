@@ -23,6 +23,39 @@ import './App.css'
 
 const currentYear = new Date().getFullYear()
 
+const advantages = [
+  {
+    image: '/images/advantages/ai-policy.png',
+    title: 'AI-Powered Policy Configuration',
+    description: 'Create and configure HR policies effortlessly with AI assistance.',
+  },
+  {
+    image: '/images/advantages/tds-fvu.png',
+    title: 'Quarterly Tax Return (FVU File)',
+    description: 'Simplify quarterly TDS return filing with FVU file generation.',
+  },
+  {
+    image: '/images/advantages/one-time.png',
+    title: 'One-Time Payment, Unlimited Scalability',
+    description: 'Pay once and use the software without recurring per-employee charges.',
+  },
+  {
+    image: '/images/advantages/customisable.png',
+    title: 'Fully Customisable',
+    description: 'Tailor the HRMS to match your organisation’s processes, policies and workflows.',
+  },
+  {
+    image: '/images/advantages/deployment.png',
+    title: 'On-Premises or Cloud Deployment',
+    description: 'Choose the deployment option that works best for your organisation.',
+  },
+  {
+    image: '/images/advantages/pay-as-needed.png',
+    title: 'Pay Only for What You Need',
+    description: 'Select the features relevant to your business and keep your HRMS investment cost-effective.',
+  },
+]
+
 const features = [
   {
     number: '01',
@@ -170,7 +203,7 @@ function App() {
       <header className="site-header">
         <div className="header-inner">
           <a className="brand" href="#home" aria-label="VetanAI home">
-            <img src="/images/vetanai-logo.jpeg" alt="VetanAI — AI-first HRMS platform" />
+            <img src="/images/vetanai-logo.png" alt="VetanAI — AI-first HRMS platform" />
           </a>
           <button
             className="menu-toggle"
@@ -195,22 +228,62 @@ function App() {
 
       <main>
         <section className="hero-section" id="home">
-          <div className="hero-art" id="platform">
-            <img
-              className="hero-art-image"
-              src="/images/vetanai-hero-reference.png"
-              alt="People-first HR with AI built in, alongside a preview of the VetanAI HR management dashboard"
-              width="1600"
-              height="665"
-              fetchPriority="high"
-            />
-            <button
-              className="hero-art-hotspot hero-art-demo"
-              type="button"
-              aria-label="Book a demo"
-              onClick={openDemo}
-            />
-            <a className="hero-art-hotspot hero-art-features" href="#features" aria-label="Explore the platform" />
+          <div className="content-width hero-grid" id="platform">
+            <div className="hero-text">
+              <span className="hero-badge"><Sparkles size={16} aria-hidden="true" /> AI-first HRMS</span>
+              <h1 className="hero-title">
+                People-first HR.<br />
+                <span>AI, built in.</span>
+              </h1>
+              <p className="hero-lead">
+                Bring employee management, attendance, payroll, and everyday HR support
+                together in one connected platform.
+              </p>
+              <div className="hero-cta">
+                <button className="hero-btn hero-btn-solid" type="button" onClick={openDemo}>
+                  Book a demo <ArrowUpRight size={18} aria-hidden="true" />
+                </button>
+                <a className="hero-btn hero-btn-ghost" href="#features">
+                  Explore the platform <ArrowRight size={18} aria-hidden="true" />
+                </a>
+              </div>
+              <ul className="hero-points" aria-label="Platform highlights">
+                <li><Check size={18} aria-hidden="true" /> Employee management</li>
+                <li><Check size={18} aria-hidden="true" /> Payroll &amp; attendance</li>
+                <li><Check size={18} aria-hidden="true" /> AI-powered support</li>
+              </ul>
+            </div>
+            <figure className="hero-media">
+              <div className="hero-device">
+                <img
+                  src="/images/vetanai-dashboard.png"
+                  alt="VetanAI HR dashboard showing attendance, active shifts, and quick-access tools"
+                  width="1674"
+                  height="768"
+                  fetchPriority="high"
+                />
+              </div>
+              <div className="hero-float-card hero-attendance-card" aria-label="Today's attendance is 94.2 percent">
+                <span className="hero-float-icon"><Gauge size={18} aria-hidden="true" /></span>
+                <span className="hero-float-copy">
+                  <small>Today&apos;s attendance</small>
+                  <strong>94.2%</strong>
+                </span>
+                <span className="hero-live-dot" aria-hidden="true" />
+              </div>
+              <div className="hero-float-card hero-copilot-card" aria-label="VetanAI Copilot has 6 leave requests waiting for review">
+                <span className="hero-float-icon hero-copilot-icon"><Bot size={19} aria-hidden="true" /></span>
+                <span className="hero-float-copy">
+                  <small>VetanAI Copilot</small>
+                  <strong>6 leave requests</strong>
+                  <em>Waiting for review</em>
+                </span>
+                <ArrowRight size={16} aria-hidden="true" />
+              </div>
+              <span className="hero-product-chip hero-chip-attendance" aria-hidden="true">
+                <Clock3 size={14} /> Live shifts
+              </span>
+            </figure>
           </div>
         </section>
 
@@ -235,6 +308,31 @@ function App() {
           </div>
         </section>
 
+        <section className="ai-section section-pad">
+          <div className="content-width ai-panel">
+            <div className="ai-copy">
+              <span className="hero-badge"><Sparkles size={16} aria-hidden="true" /> Intelligence built in</span>
+              <h2>Let AI take care<br />of the busywork.</h2>
+              <p>
+                Make everyday HR simpler with an AI assistant for policy questions,
+                document discovery, and workforce insights—right where your team works.
+              </p>
+              <a className="hero-btn hero-btn-solid ai-cta" href="#features">
+                Explore AI features <ArrowRight size={18} aria-hidden="true" />
+              </a>
+            </div>
+            <div className="ai-assistant-card">
+              <div className="assistant-header"><span className="assistant-avatar"><Bot size={19} /></span><span><b>VetanAI Copilot</b><small>HR assistant · Ready to help</small></span><span className="online-dot" /></div>
+              <div className="chat-question">How many leave requests need approval?</div>
+              <div className="chat-answer"><span className="answer-icon"><Sparkles size={14} /></span><p><b>There are 6 requests awaiting review.</b><br />You can review them in Leave &amp; Holidays.</p></div>
+              <div className="chat-input"><span>Ask about your people...</span><span className="send-button"><ArrowRight size={14} /></span></div>
+              <div className="assistant-footnote">AI responses can be reviewed before taking action.</div>
+            </div>
+            <div className="ai-decor ai-decor-one" />
+            <div className="ai-decor ai-decor-two" />
+          </div>
+        </section>
+
         <section className="benefits-section section-pad" id="why-vetanai">
           <div className="content-width">
             <div className="section-heading benefits-heading">
@@ -254,28 +352,23 @@ function App() {
           </div>
         </section>
 
-        <section className="ai-section section-pad">
-          <div className="content-width ai-panel">
-            <div className="ai-copy">
-              <span className="eyebrow eyebrow-light"><Sparkles size={15} /> Intelligence built in</span>
-              <h2>Let AI take care<br />of the busywork.</h2>
-              <p>
-                Make everyday HR simpler with an AI assistant for policy questions,
-                document discovery, and workforce insights—right where your team works.
-              </p>
-              <a className="button button-white" href="#features">
-                Explore AI features <ArrowRight size={16} />
-              </a>
+        <section className="advantages-section section-pad" aria-labelledby="advantages-title">
+          <div className="advantages-inner">
+            <div className="advantages-heading">
+              <span className="advantages-badge"><Sparkles size={16} aria-hidden="true" /> Our key advantages</span>
+              <h2 id="advantages-title">
+                More Flexibility. More Control. <span>Greater Value.</span>
+              </h2>
             </div>
-            <div className="ai-assistant-card">
-              <div className="assistant-header"><span className="assistant-avatar"><Bot size={19} /></span><span><b>VetanAI Copilot</b><small>HR assistant · Ready to help</small></span><span className="online-dot" /></div>
-              <div className="chat-question">How many leave requests need approval?</div>
-              <div className="chat-answer"><span className="answer-icon"><Sparkles size={14} /></span><p><b>There are 6 requests awaiting review.</b><br />You can review them in Leave &amp; Holidays.</p></div>
-              <div className="chat-input"><span>Ask about your people...</span><span className="send-button"><ArrowRight size={14} /></span></div>
-              <div className="assistant-footnote">AI responses can be reviewed before taking action.</div>
-            </div>
-            <div className="ai-decor ai-decor-one" />
-            <div className="ai-decor ai-decor-two" />
+            <ul className="advantages-grid">
+              {advantages.map(({ image, title, description }) => (
+                <li className="advantage-item" key={title}>
+                  <img className="advantage-icon" src={image} alt="" width="236" height="172" loading="lazy" />
+                  <h3>{title}</h3>
+                  <p>{description}</p>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
@@ -324,28 +417,38 @@ function App() {
         </section>
 
         <section className="contact-section section-pad" id="contact">
-          <div className="contact-art">
-            <img
-              className="contact-art-image"
-              src="/images/vetanai-contact-cta.png"
-              alt="VetanAI contact artwork with the headline Let’s make HR work better and an AI Copilot preview."
-              width="1600"
-              height="600"
-              loading="lazy"
-            />
-            <button
-              className="contact-art-hotspot contact-art-demo"
-              type="button"
-              aria-label="Book a demo"
-              onClick={openDemo}
-            />
+          <div className="content-width contact-cta">
+            <div className="contact-cta-text">
+              <span className="hero-badge"><Sparkles size={16} aria-hidden="true" /> Ready when you are</span>
+              <h2 className="contact-cta-title">
+                Let’s make HR<br />
+                <span>work better.</span>
+              </h2>
+              <p className="contact-cta-lead">See how VetanAI can bring your people operations together.</p>
+              <button className="hero-btn hero-btn-solid" type="button" onClick={openDemo}>
+                Book a demo <ArrowRight size={18} aria-hidden="true" />
+              </button>
+            </div>
+            <div className="contact-cta-visual">
+              <span className="cta-tile cta-tile-blue" aria-hidden="true"><Users size={28} /></span>
+              <span className="cta-tile cta-tile-green" aria-hidden="true"><CalendarDays size={28} /></span>
+              <span className="cta-tile cta-tile-violet" aria-hidden="true"><Bot size={28} /></span>
+              <span className="cta-tile cta-tile-orange" aria-hidden="true"><BarChart3 size={28} /></span>
+              <div className="ai-assistant-card contact-chat" aria-label="VetanAI Copilot chat preview">
+                <div className="assistant-header"><span className="assistant-avatar"><Bot size={19} /></span><span><b>VetanAI Copilot</b><small>Ask me anything — I’m here to help!</small></span><span className="online-dot" /></div>
+                <div className="chat-question">How many leave requests need approval?</div>
+                <div className="chat-answer"><span className="answer-icon"><Sparkles size={14} /></span><p><b>There are 6 requests awaiting review.</b><br />You can review them in the Leave section.</p></div>
+                <div className="chat-input"><span>Ask about your people...</span><span className="send-button"><ArrowRight size={14} /></span></div>
+                <div className="assistant-footnote">AI responses can be inaccurate. Please verify actions.</div>
+              </div>
+            </div>
           </div>
         </section>
       </main>
 
       <footer className="site-footer">
         <div className="content-width footer-inner">
-          <a className="footer-brand" href="#home"><img src="/images/vetanai-logo.jpeg" alt="VetanAI" /></a>
+          <a className="footer-brand" href="#home"><img src="/images/vetanai-logo.png" alt="VetanAI" /></a>
           <p>AI-first HRMS platform</p>
           <span>© {currentYear} VetanAI. All rights reserved.</span>
         </div>

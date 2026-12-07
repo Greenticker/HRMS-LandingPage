@@ -16,12 +16,19 @@
   --accent: #4c6fbf;
   --soft-blue: #dce6ff;
   --pale-blue: #f1f5ff;
-  --text: #334155;
-  --muted: #64748b;
+  --text: #1e293b;
+  --muted: #475569;
   --border: #e2e8f0;
   --orange: #f07826;
   --success: #16a34a;
   --warning: #d97706;
+  --ai: #6d28d9;
+  --ai-soft: #f3efff;
+  --panel-bg:
+    radial-gradient(ellipse 60% 70% at 78% 40%, rgba(110, 140, 255, .35), transparent 70%),
+    radial-gradient(ellipse 50% 60% at 0% 100%, rgba(20, 40, 120, .6), transparent 70%),
+    linear-gradient(135deg, #142a78 0%, #1d3fa8 55%, #2448b8 100%);
+  --accent-gradient: linear-gradient(90deg, #8fd3ff 0%, #c9d6ff 55%, #d9c8ff 100%);
 }
 
 * {
