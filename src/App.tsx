@@ -8,7 +8,13 @@ import {
   CalendarDays,
   Check,
   Clock3,
+  CloudUpload,
   FileCheck2,
+  FileCog,
+  FileText,
+  Infinity as InfinityIcon,
+  Layers,
+  SlidersHorizontal,
   Gauge,
   MapPin,
   Menu,
@@ -23,34 +29,53 @@ import './App.css'
 
 const currentYear = new Date().getFullYear()
 
+function GlowDecor({ variant }: { variant: 'hero' | 'panel' }) {
+  return (
+    <div className={`hero-decor decor-${variant}`} aria-hidden="true">
+      <span className="hero-dots" />
+      <span className="hero-glow hero-glow-main" />
+      <span className="hero-glow hero-glow-violet" />
+      <span className="hero-glow hero-glow-low" />
+      <span className="hero-ring hero-ring-1" />
+      <span className="hero-ring hero-ring-2" />
+      <span className="hero-ring hero-ring-3" />
+      <svg className="hero-waves" viewBox="0 0 1440 220" preserveAspectRatio="none">
+        <path d="M0 150 C 260 60, 520 210, 820 130 S 1260 40, 1440 110" />
+        <path d="M0 190 C 300 110, 600 230, 900 170 S 1280 90, 1440 150" />
+      </svg>
+    </div>
+  )
+}
+
 const advantages = [
   {
-    image: '/images/advantages/ai-policy.png',
+    icon: FileCog,
     title: 'AI-Powered Policy Configuration',
     description: 'Create and configure HR policies effortlessly with AI assistance.',
   },
   {
-    image: '/images/advantages/tds-fvu.png',
+    icon: FileText,
+    badge: 'TDS',
     title: 'Quarterly Tax Return (FVU File)',
     description: 'Simplify quarterly TDS return filing with FVU file generation.',
   },
   {
-    image: '/images/advantages/one-time.png',
+    icon: InfinityIcon,
     title: 'One-Time Payment, Unlimited Scalability',
-    description: 'Pay once and use the software without recurring per-employee charges.',
+    description: 'Pay once and use the software without per-employee charges.',
   },
   {
-    image: '/images/advantages/customisable.png',
+    icon: SlidersHorizontal,
     title: 'Fully Customisable',
-    description: 'Tailor the HRMS to match your organisation’s processes, policies and workflows.',
+    description: 'Tailor the HRMS to match your organisation’s unique processes and workflows.',
   },
   {
-    image: '/images/advantages/deployment.png',
+    icon: CloudUpload,
     title: 'On-Premises or Cloud Deployment',
     description: 'Choose the deployment option that works best for your organisation.',
   },
   {
-    image: '/images/advantages/pay-as-needed.png',
+    icon: Layers,
     title: 'Pay Only for What You Need',
     description: 'Select the features relevant to your business and keep your HRMS investment cost-effective.',
   },
@@ -228,6 +253,7 @@ function App() {
 
       <main>
         <section className="hero-section" id="home">
+          <GlowDecor variant="hero" />
           <div className="content-width hero-grid" id="platform">
             <div className="hero-text">
               <span className="hero-badge"><Sparkles size={16} aria-hidden="true" /> AI-first HRMS</span>
@@ -310,6 +336,7 @@ function App() {
 
         <section className="ai-section section-pad">
           <div className="content-width ai-panel">
+            <GlowDecor variant="panel" />
             <div className="ai-copy">
               <span className="hero-badge"><Sparkles size={16} aria-hidden="true" /> Intelligence built in</span>
               <h2>Let AI take care<br />of the busywork.</h2>
@@ -328,8 +355,6 @@ function App() {
               <div className="chat-input"><span>Ask about your people...</span><span className="send-button"><ArrowRight size={14} /></span></div>
               <div className="assistant-footnote">AI responses can be reviewed before taking action.</div>
             </div>
-            <div className="ai-decor ai-decor-one" />
-            <div className="ai-decor ai-decor-two" />
           </div>
         </section>
 
@@ -353,19 +378,27 @@ function App() {
         </section>
 
         <section className="advantages-section section-pad" aria-labelledby="advantages-title">
-          <div className="advantages-inner">
-            <div className="advantages-heading">
-              <span className="advantages-badge"><Sparkles size={16} aria-hidden="true" /> Our key advantages</span>
+          <div className="advantages-panel">
+            <div className="advantages-intro">
+              <span className="hero-badge"><Sparkles size={16} aria-hidden="true" /> Key advantages</span>
               <h2 id="advantages-title">
-                More Flexibility. More Control. <span>Greater Value.</span>
+                More Flexibility.<br />
+                More Control.<br />
+                <span>Greater Value.</span>
               </h2>
+              <p>A powerful HRMS that adapts to your policies, people and growth.</p>
             </div>
             <ul className="advantages-grid">
-              {advantages.map(({ image, title, description }) => (
+              {advantages.map(({ icon: Icon, badge, title, description }) => (
                 <li className="advantage-item" key={title}>
-                  <img className="advantage-icon" src={image} alt="" width="236" height="172" loading="lazy" />
-                  <h3>{title}</h3>
-                  <p>{description}</p>
+                  <span className="advantage-icon" aria-hidden="true">
+                    <Icon size={36} strokeWidth={1.7} />
+                    {badge && <b>{badge}</b>}
+                  </span>
+                  <div>
+                    <h3>{title}</h3>
+                    <p>{description}</p>
+                  </div>
                 </li>
               ))}
             </ul>
@@ -418,6 +451,7 @@ function App() {
 
         <section className="contact-section section-pad" id="contact">
           <div className="content-width contact-cta">
+            <GlowDecor variant="panel" />
             <div className="contact-cta-text">
               <span className="hero-badge"><Sparkles size={16} aria-hidden="true" /> Ready when you are</span>
               <h2 className="contact-cta-title">
