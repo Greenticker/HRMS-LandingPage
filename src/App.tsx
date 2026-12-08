@@ -380,7 +380,7 @@ function App() {
         <section className="advantages-section section-pad" aria-labelledby="advantages-title">
           <div className="advantages-panel">
             <div className="advantages-intro">
-              <span className="hero-badge"><Sparkles size={16} aria-hidden="true" /> Key advantages</span>
+              <span className="hero-badge"><Sparkles size={16} aria-hidden="true" /> Product's USP</span>
               <h2 id="advantages-title">
                 More Flexibility.<br />
                 More Control.<br />
